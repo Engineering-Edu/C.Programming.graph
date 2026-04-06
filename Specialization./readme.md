@@ -1,0 +1,2 @@
+- https://www.coursera.org/specializations/c-programming
+- https://www.coursera.org/specializations/advanced-embedded-linux-development
